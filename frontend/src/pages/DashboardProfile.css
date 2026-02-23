@@ -1,0 +1,183 @@
+/* ========================================
+   Dashboard Profile Styles
+======================================== */
+
+.dashboard-profile__title {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-6);
+}
+
+/* Tabs */
+.dashboard-profile__tabs {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+  border-bottom: 1px solid var(--color-gray-light);
+}
+
+.dashboard-profile__tab {
+  padding: var(--space-3) var(--space-5);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-gray-dark);
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  margin-bottom: -1px;
+}
+
+.dashboard-profile__tab:hover {
+  color: var(--color-primary);
+}
+
+.dashboard-profile__tab.active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+}
+
+/* Messages */
+.dashboard-profile__message {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  margin-bottom: var(--space-6);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+}
+
+.dashboard-profile__message svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.dashboard-profile__message--success {
+  background-color: rgba(122, 158, 126, 0.1);
+  color: var(--color-success);
+  border-left: 3px solid var(--color-success);
+}
+
+.dashboard-profile__message--error {
+  background-color: rgba(194, 123, 123, 0.1);
+  color: var(--color-error);
+  border-left: 3px solid var(--color-error);
+}
+
+/* Form */
+.dashboard-profile__form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+/* Cards */
+.dashboard-profile__card {
+  padding: var(--space-6);
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.dashboard-profile__card-title {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-5);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--color-gray-light);
+}
+
+/* Form elements */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.form-hint {
+  display: block;
+  margin-top: var(--space-1);
+  font-size: var(--text-xs);
+  color: var(--color-gray);
+}
+
+.form-input:disabled {
+  background-color: var(--color-beige);
+  cursor: not-allowed;
+}
+
+/* Actions */
+.dashboard-profile__actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Account Info */
+.dashboard-profile__account-info {
+  display: flex;
+  gap: var(--space-8);
+  margin-top: var(--space-8);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-gray-light);
+}
+
+.dashboard-profile__account-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.dashboard-profile__account-label {
+  font-size: var(--text-xs);
+  color: var(--color-gray);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.dashboard-profile__account-value {
+  font-weight: 500;
+  color: var(--color-charcoal);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard-profile__tabs {
+    overflow-x: auto;
+  }
+
+  .dashboard-profile__tab {
+    white-space: nowrap;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-profile__account-info {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .dashboard-profile__actions {
+    justify-content: stretch;
+  }
+
+  .dashboard-profile__actions .btn {
+    width: 100%;
+  }
+}
+```
+
+## 5. Structure finale des fichiers Dashboard
+```
+frontend/src/pages/
+├── DashboardLayout.jsx
+├── DashboardLayout.css
+├── DashboardHome.jsx
+├── DashboardHome.css
+├── DashboardOrders.jsx
+├── DashboardOrders.css
+├── DashboardProfile.jsx
+└── DashboardProfile.css

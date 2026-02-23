@@ -1,0 +1,109 @@
+/* ========================================
+   Order Confirmation Page Styles
+======================================== */
+
+.confirmation-page {
+  padding-top: 120px;
+  padding-bottom: var(--space-16);
+  min-height: 100vh;
+  background-color: var(--color-cream);
+  display: flex;
+  align-items: center;
+}
+
+.confirmation-card {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: var(--space-10);
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+}
+
+.confirmation-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  margin-bottom: var(--space-6);
+  background-color: rgba(122, 158, 126, 0.1);
+  border-radius: var(--radius-full);
+}
+
+.confirmation-icon svg {
+  width: 40px;
+  height: 40px;
+  color: var(--color-success);
+}
+
+.confirmation-card h1 {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-4);
+  color: var(--color-success);
+}
+
+.confirmation-message {
+  color: var(--color-gray-dark);
+  margin-bottom: var(--space-8);
+}
+
+.confirmation-order-number {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  margin-bottom: var(--space-6);
+  background-color: var(--color-beige);
+  border-radius: var(--radius-md);
+}
+
+.confirmation-order-number span {
+  font-size: var(--text-sm);
+  color: var(--color-gray);
+}
+
+.confirmation-order-number strong {
+  font-size: var(--text-xl);
+  color: var(--color-primary);
+  font-family: var(--font-display);
+}
+
+.confirmation-details {
+  display: flex;
+  justify-content: space-around;
+  padding: var(--space-5) 0;
+  margin-bottom: var(--space-8);
+  border-top: 1px solid var(--color-gray-light);
+  border-bottom: 1px solid var(--color-gray-light);
+}
+
+.confirmation-detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.confirmation-detail span {
+  font-size: var(--text-xs);
+  color: var(--color-gray);
+}
+
+.confirmation-detail strong {
+  font-size: var(--text-base);
+  color: var(--color-charcoal);
+}
+
+.confirmation-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+@media (max-width: 768px) {
+  .confirmation-card {
+    padding: var(--space-6);
+    margin: 0 var(--space-4);
+  }
+}
